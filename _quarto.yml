@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "tarjeta/*"
 
 website:
   title: "Harold Llauca"
