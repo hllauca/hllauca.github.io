@@ -1,17 +1,17 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Llauca Soto;Harold Omar;;Dr.(c);
+N:Llauca;Harold;;;
 FN:Harold Llauca
 TITLE:Especialista en Hidrología
 ORG:SENAMHI
 TEL;TYPE=CELL,VOICE:+51954301911
-EMAIL;TYPE=INTERNET,PREF:hllauca@gmail.com
+EMAIL;TYPE=INTERNET,WORK:hllauca@senamhi.gob.pe
+EMAIL;TYPE=INTERNET,HOME,PREF:hllauca@gmail.com
 URL:https://hllauca.github.io
 X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/hllauca
 item1.URL:https://www.linkedin.com/in/hllauca
 item1.X-ABLabel:LinkedIn
 ADR;TYPE=WORK:;;;Lima;;;Perú
-NOTE:Hidrólogo e Ingeniero en Recursos Hídricos. MSc. Universidad de Chile\, candidato a Ph.D. (UNALM). Investigador RENACYT.
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGB
  cUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgo
  KCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAEsAS
