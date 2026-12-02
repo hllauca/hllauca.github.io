@@ -5,18 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Harold Llauca · Hidrólogo</title>
 <meta name="description" content="Tarjeta de presentación digital de Harold Llauca, hidrólogo e ingeniero en recursos hídricos.">
-<meta name="theme-color" content="#0b2a42">
+<meta name="theme-color" content="#16181c">
 <meta property="og:title" content="Harold Llauca · Hidrólogo">
 <meta property="og:description" content="Especialista en Hidrología · Lima, Perú">
 <meta property="og:image" content="foto.jpg">
 <link rel="apple-touch-icon" href="foto.jpg">
 <style>
   :root {
-    --navy: #0b2a42; --navy-2: #123a5a; --sky: #78c4eb;
-    --ink: #13212c; --muted: #5b6b78; --line: #e3e8ec; --bg: #f3f6f8; --card: #fff;
+    --hero: #16181c; --blue: #2b7de9; --blue-tint: rgba(43,125,233,.12);
+    --ink: #16181c; --muted: #6b7078; --line: #e2e4e8; --bg: #eceef1; --card: #fff;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --ink: #e8eef2; --muted: #9aabb8; --line: #233544; --bg: #071a29; --card: #0d2436; }
+    :root { --hero: #0f1012; --blue: #5ea3ff; --blue-tint: rgba(94,163,255,.14);
+      --ink: #ececee; --muted: #9a9fa7; --line: #2a2d33; --bg: #08090a; --card: #1a1c20; }
   }
   * { box-sizing: border-box; margin: 0; }
   body {
@@ -25,28 +26,27 @@
     display: flex; justify-content: center; padding: 24px 16px 40px;
   }
   .card { width: 100%; max-width: 420px; background: var(--card); border-radius: 20px;
-    border: 1px solid var(--line); overflow: hidden; box-shadow: 0 8px 24px rgba(11,42,66,.08); }
-  .hero { background: var(--navy); color: #fff; padding: 32px 24px 24px; text-align: center; position: relative; }
+    border: 1px solid var(--line); overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+  .hero { background: var(--hero); color: #fff; padding: 32px 24px 24px; text-align: center; position: relative; }
   .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 24px;
     background: radial-gradient(120% 24px at 50% 100%, var(--card) 99%, transparent 100%); }
   .photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover;
-    border: 3px solid var(--sky); display: block; margin: 0 auto 16px; }
+    border: 3px solid var(--blue); display: block; margin: 0 auto 16px; }
   h1 { font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
-  .role { margin-top: 4px; font-size: 15px; color: #cfe6f4; }
+  .role { margin-top: 4px; font-size: 15px; color: #b9bec6; }
   .body { padding: 16px 24px 24px; }
   .save { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
-    background: var(--navy); color: #fff; text-decoration: none; font-weight: 600; font-size: 16px;
+    background: var(--blue); color: #fff; text-decoration: none; font-weight: 600; font-size: 16px;
     padding: 14px; border-radius: 12px; min-height: 48px; }
-  @media (prefers-color-scheme: dark) { .save { background: var(--sky); color: var(--navy); } }
-  .save:focus-visible, .row:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+  @media (prefers-color-scheme: dark) { .save { color: #0b0c0e; } }
+  .save:focus-visible, .row:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
   ul { list-style: none; padding: 0; margin-top: 16px; }
   .row { display: flex; align-items: center; gap: 16px; padding: 12px 8px; border-radius: 12px;
     color: inherit; text-decoration: none; min-height: 56px; }
-  .row:hover { background: rgba(120,196,235,.12); }
+  .row:hover { background: var(--blue-tint); }
   li + li .row { border-top: 1px solid var(--line); border-radius: 0; }
   .ico { width: 40px; height: 40px; flex: none; border-radius: 10px; display: grid; place-items: center;
-    background: rgba(120,196,235,.18); color: var(--navy-2); }
-  @media (prefers-color-scheme: dark) { .ico { color: var(--sky); } }
+    background: var(--blue-tint); color: var(--blue); }
   .ico svg { width: 20px; height: 20px; }
   .lbl { font-size: 12px; color: var(--muted); }
   .val { font-size: 15px; font-weight: 500; word-break: break-word; }
